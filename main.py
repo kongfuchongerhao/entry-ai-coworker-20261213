@@ -1,4 +1,4 @@
-"""Funniest single line about working with an AI coworker."""
+"""One funny line about an AI coworker: time saved vs. time spent checking."""
 
 import os
 
@@ -6,7 +6,7 @@ LINE = "My AI coworker saved me two hours of writing and cost me three hours of 
 
 
 def main() -> None:
-    # Field rule: a single funny line; keep it short for the bytes tie-break.
+    # Single-line field: keep the line inside the byte limit.
     assert 1 <= len(LINE) <= 140 and "\n" not in LINE
     output_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     os.makedirs(output_dir, exist_ok=True)
